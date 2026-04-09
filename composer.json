@@ -1,0 +1,47 @@
+{
+    "name": "urlcv/source-map-checker",
+    "description": "Check any public website for exposed JavaScript source maps and debug artefacts. Powers the free Source Map Checker tool at urlcv.com.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "source-map",
+        "sourcemap",
+        "javascript",
+        "security",
+        "debug",
+        "devtools",
+        "webpack",
+        "pentest",
+        "osint"
+    ],
+    "homepage": "https://urlcv.com/tools/source-map-checker",
+    "authors": [
+        {
+            "name": "URLCV",
+            "homepage": "https://urlcv.com"
+        }
+    ],
+    "require": {
+        "php": "^8.1"
+    },
+    "suggest": {
+        "illuminate/support": "Required for Laravel integration (Blade views)"
+    },
+    "autoload": {
+        "psr-4": {
+            "URLCV\\SourceMapChecker\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "URLCV\\SourceMapChecker\\Laravel\\SourceMapCheckerServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
